@@ -110,3 +110,44 @@ xychart-beta
 ```
 
 Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
+
+## Quick start
+
+In one line: Design every interface state, not just the happy path.
+
+Start here: **Loading:** skeleton or progress that matches the layout, no layout jump when data lands.
+
+You need before starting: the real request, the real audience or user, access to the place where the work lives, and permission for any step that sends, publishes, pays or deletes.
+
+You get at the end: the finished work, the evidence it was checked, the open risks named, and the next step with an owner.
+
+## Do and do not
+
+| Do | Do not |
+| --- | --- |
+| Follow the steps in order and keep evidence | Skip steps silently and hope |
+| Name uncertainty plainly | Invent facts, numbers or history |
+| Verify the live result | Trust a success screen or a memory |
+| Stop and ask when permission is missing | Push through irreversible steps |
+
+## Common mistakes
+
+- A screen is not done until loading, empty, error and success all render deliberately.
+- Never show a spinner forever; every wait needs a timeout and an exit.
+- Teach the reflex: happy path is one state of six.
+
+## If it goes wrong
+
+Stop. Say what happened, what it affected, and what is still true. Fix the smallest cause first, verify again, and write the lesson into the checklist so the same failure cannot repeat quietly. Hiding a mistake costs more than the mistake.
+
+## Questions people ask
+
+**Is this overkill for small work?** For tiny reversible work, use the short version: first step, last check, done. For anything public, paid, sent in your name or hard to undo, use the full method.
+
+**What if a step cannot be done?** Name it, say why, and get a decision. A named gap is manageable. A hidden gap is a future incident.
+
+**How do I know it worked?** The finish checklist is complete and the live result matches the original request. Effort is not evidence.
+
+## Related skills
+
+Start with brief-first when the request is vague, think-first before acting, and verify-first before claiming anything is done. Then use the specialist skill for the task itself.
