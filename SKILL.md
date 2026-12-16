@@ -1,6 +1,6 @@
 ---
 name: ui-states
-description: "Design every interface state, not just the happy path. Use when building frontend screens, forms, lists, dashboards or any UI that loads data, can be empty, or can fail. Covers Loading; Empty; Error; Partial. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Design every interface state, not just the happy path. Use when building frontend screens, forms, lists, dashboards or any UI that loads data, can be empty, or can fail. Covers Loading; Empty; Error; Partial. For anyone doing ui states with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -62,12 +62,12 @@ Read it top to bottom. Each box in ui states must leave evidence the next box ca
 
 Scenario: you are building frontend screens, forms, lists, dashboards or any UI that loads data, can be empty, or can fail. A careful run:
 
-1. **Loading:** skeleton or progress that matches the layout, no layout jump when data lands.. Evidence noted before moving on.
-2. **Empty:** explain why it is empty and give the one action that fills it. Never a blank box.. Evidence noted before moving on.
-3. **Error:** plain words what failed, what is safe, and a retry that actually retries.. Evidence noted before moving on.
-4. **Partial:** show what loaded, mark what did not, never fake completeness.. Evidence noted before moving on.
-5. **Success:** confirm what happened in the place the user is looking.. Evidence noted before moving on.
-6. **Disabled and permission states:** say why, and what unlocks it.. Evidence noted before moving on.
+1. **Loading:** skeleton or progress that matches the layout, no layout jump when data lands..
+2. **Empty:** explain why it is empty and give the one action that fills it. Never a blank box..
+3. **Error:** plain words what failed, what is safe, and a retry that actually retries..
+4. **Partial:** show what loaded, mark what did not, never fake completeness..
+5. **Success:** confirm what happened in the place the user is looking..
+6. **Disabled and permission states:** say why, and what unlocks it..
 
 The output is the ui-states result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -79,12 +79,12 @@ The output is the ui-states result plus its evidence trail: checked, changed, st
 
 ## Finish checklist
 
-- [ ] Loading
-- [ ] Empty
-- [ ] Error
-- [ ] Partial
-- [ ] Success
-- [ ] Disabled and permission states
+- [ ] **Loading:** skeleton or progress that matches the layout, no layout jump when data lands
+- [ ] **Empty:** explain why it is empty and give the one action that fills it. Never a blank box
+- [ ] **Error:** plain words what failed, what is safe, and a retry that actually retries
+- [ ] **Partial:** show what loaded, mark what did not, never fake completeness
+- [ ] **Success:** confirm what happened in the place the user is looking
+- [ ] **Disabled and permission states:** say why, and what unlocks it
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -99,7 +99,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 420 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 283 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for ui states: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -150,8 +150,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After ui-states: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Loading:** skeleton or progress that matches the layout, no layout jump when data lands skipped, output looks finished, mistakes surface late.
+After ui-states: **Disabled and permission states:** say why, and what unlocks it is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 
