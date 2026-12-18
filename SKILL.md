@@ -4,7 +4,7 @@ description: "Design every interface state, not just the happy path. Use when bu
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Ui States
@@ -25,6 +25,10 @@ Every screen has more states than the one in the design file. Users meet the oth
 - A screen is not done until loading, empty, error and success all render deliberately.
 - Never show a spinner forever; every wait needs a timeout and an exit.
 - Teach the reflex: happy path is one state of six.
+
+## Craft reflex
+
+Design every state: loading, empty, error, success, disabled and offline. No blank screens, no dead buttons, clear next action in each state.
 
 ## When to use this
 
