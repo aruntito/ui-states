@@ -47,11 +47,11 @@ Use ui-states when building frontend screens, forms, lists, dashboards or any UI
 
 **When:** Use it when building frontend screens, forms, lists, dashboards or any UI that loads data, can be empty, or can fail. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Every screen, form, list and dashboard that loads data is the surface: loading, empty, error, partial, success and disabled or permission states, each rendered deliberately. Screenshots or a component catalogue showing all six states are better proof than the happy path alone.
 
 **Why yes:** Because a screen is not done until loading, empty, error and success all render deliberately, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A one-user internal tool can keep states plain and brief. Shipping only the happy path on a customer screen means the first empty list, failed request or expired permission becomes a blank box or an endless spinner in front of a real user.
 
 ## Diagram
 
